@@ -1,0 +1,6 @@
+For backend 
+venv\Scripts\activate
+node server.js
+
+for front end 
+npm run dev 

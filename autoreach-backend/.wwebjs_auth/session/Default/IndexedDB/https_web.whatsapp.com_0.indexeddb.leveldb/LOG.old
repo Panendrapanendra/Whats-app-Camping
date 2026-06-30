@@ -1,0 +1,27 @@
+2026/05/04-15:40:37.313 3aec Reusing MANIFEST C:\Users\panen\autoreach-ui\autoreach-backend\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/05/04-15:40:37.313 3aec Recovering log #342
+2026/05/04-15:40:37.357 3aec Reusing old log C:\Users\panen\autoreach-ui\autoreach-backend\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000342.log 
+2026/05/04-15:40:40.913 1c04 Level-0 table #361: started
+2026/05/04-15:40:40.928 1c04 Level-0 table #361: 1011676 bytes OK
+2026/05/04-15:40:40.929 1c04 Delete type=0 #342
+2026/05/04-15:40:40.931 1c04 Compacting 1@0 + 0@1 files
+2026/05/04-15:40:40.945 1c04 Generated table #362@0: 27513 keys, 469387 bytes
+2026/05/04-15:40:40.951 1c04 Generated table #363@0: 8014 keys, 137270 bytes
+2026/05/04-15:40:40.952 1c04 Compacted 1@0 + 0@1 files => 606657 bytes
+2026/05/04-15:40:40.952 1c04 compacted to: files[ 0 2 13 0 0 0 0 ]
+2026/05/04-15:40:40.976 14e0 Compacting 1@1 + 10@2 files
+2026/05/04-15:40:41.019 14e0 Generated table #364@1: 62498 keys, 2224568 bytes
+2026/05/04-15:40:41.040 14e0 Generated table #365@1: 14387 keys, 2154298 bytes
+2026/05/04-15:40:41.053 14e0 Generated table #366@1: 1072 keys, 2129812 bytes
+2026/05/04-15:40:41.068 14e0 Generated table #367@1: 1193 keys, 2133947 bytes
+2026/05/04-15:40:41.082 14e0 Generated table #368@1: 850 keys, 2128028 bytes
+2026/05/04-15:40:41.100 14e0 Generated table #369@1: 9014 keys, 2161195 bytes
+2026/05/04-15:40:41.132 14e0 Generated table #370@1: 22775 keys, 2245243 bytes
+2026/05/04-15:40:41.154 14e0 Generated table #371@1: 14784 keys, 2181815 bytes
+2026/05/04-15:40:41.175 14e0 Generated table #372@1: 27362 keys, 2152898 bytes
+2026/05/04-15:40:41.214 14e0 Generated table #373@1: 96024 keys, 2246381 bytes
+2026/05/04-15:40:41.221 14e0 Generated table #374@1: 12678 keys, 294607 bytes
+2026/05/04-15:40:41.221 14e0 Compacted 1@1 + 10@2 files => 22052792 bytes
+2026/05/04-15:40:41.222 14e0 compacted to: files[ 0 1 14 0 0 0 0 ]
+2026/05/04-15:40:41.222 14e0 Delete type=2 #361
+2026/05/04-15:40:41.222 14e0 Delete type=2 #362

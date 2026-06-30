@@ -1,0 +1,46 @@
+@import "tailwindcss";
+body {
+  margin: 0;
+  /* NEW DEEP SPACE BACKGROUND - Derived from reference image colorful palette */
+  background:
+    radial-gradient(ellipse at bottom, #111e3c 0%, #030712 100%),
+    conic-gradient(from 180deg at 50% 50%, #4a1d96 0%, #030712 25%, #030712 75%, #4a1d96 100%);
+  background-blend-mode: overlay;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* 3D Perspective Grid Background */
+.cyber-grid-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  z-index: 0;
+  perspective: 1000px;
+}
+
+.cyber-grid {
+  position: absolute;
+  bottom: -40%;
+  left: -50%;
+  width: 200%;
+  height: 150%;
+  /* NEW MULTI-COLOR GRID LINES (Teal and Pink blend) */
+  background-image:
+    linear-gradient(to right, rgba(45, 212, 191, 0.1) 2px, transparent 2px),
+    linear-gradient(to top, rgba(236, 72, 153, 0.1) 2px, transparent 2px);
+  background-size: 80px 80px;
+  transform: rotateX(75deg);
+  transform-origin: top center;
+  animation: grid-move 3s linear infinite;
+  mask-image: linear-gradient(to top, rgba(0,0,0,1) 10%, rgba(0,0,0,0) 60%);
+  -webkit-mask-image: linear-gradient(to top, rgba(0,0,0,1) 10%, rgba(0,0,0,0) 60%);
+}
+
+@keyframes grid-move {
+  0% { transform: rotateX(75deg) translateY(0); }
+  100% { transform: rotateX(75deg) translateY(80px); /* Must match background-size */ }
+}

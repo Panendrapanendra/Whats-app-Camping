@@ -1,0 +1,44 @@
+2026/05/04-15:43:15.823 610c Reusing MANIFEST C:\Users\panen\autoreach-ui\autoreach-backend\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/05/04-15:43:15.824 610c Recovering log #360
+2026/05/04-15:43:15.861 610c Reusing old log C:\Users\panen\autoreach-ui\autoreach-backend\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000360.log 
+2026/05/04-15:43:15.861 610c Delete type=2 #346
+2026/05/04-15:43:15.861 610c Delete type=2 #347
+2026/05/04-15:43:15.861 610c Delete type=2 #348
+2026/05/04-15:43:15.861 610c Delete type=2 #349
+2026/05/04-15:43:15.861 610c Delete type=2 #350
+2026/05/04-15:43:15.861 610c Delete type=2 #351
+2026/05/04-15:43:15.861 610c Delete type=2 #352
+2026/05/04-15:43:15.865 610c Delete type=2 #353
+2026/05/04-15:43:15.865 610c Delete type=2 #354
+2026/05/04-15:43:15.865 610c Delete type=2 #355
+2026/05/04-15:43:17.909 54cc Level-0 table #377: started
+2026/05/04-15:43:17.925 54cc Level-0 table #377: 1102714 bytes OK
+2026/05/04-15:43:17.926 54cc Delete type=0 #360
+2026/05/04-15:43:18.872 ea0 Compacting 1@0 + 1@1 files
+2026/05/04-15:43:18.890 ea0 Generated table #378@0: 28985 keys, 549665 bytes
+2026/05/04-15:43:18.896 ea0 Generated table #379@0: 8041 keys, 137739 bytes
+2026/05/04-15:43:18.896 ea0 Compacted 1@0 + 1@1 files => 687404 bytes
+2026/05/04-15:43:18.897 ea0 compacted to: files[ 0 2 14 0 0 0 0 ]
+2026/05/04-15:43:18.897 ea0 Delete type=2 #363
+2026/05/04-15:43:18.897 ea0 Delete type=2 #377
+2026/05/04-15:43:19.107 ea0 Compacting 1@1 + 8@2 files
+2026/05/04-15:43:19.153 ea0 Generated table #380@1: 64483 keys, 2226422 bytes
+2026/05/04-15:43:19.174 ea0 Generated table #381@1: 18339 keys, 2160597 bytes
+2026/05/04-15:43:19.186 ea0 Generated table #382@1: 1037 keys, 2128615 bytes
+2026/05/04-15:43:19.199 ea0 Generated table #383@1: 1263 keys, 2138529 bytes
+2026/05/04-15:43:19.212 ea0 Generated table #384@1: 794 keys, 2127584 bytes
+2026/05/04-15:43:19.228 ea0 Generated table #385@1: 7364 keys, 2153101 bytes
+2026/05/04-15:43:19.264 ea0 Generated table #386@1: 23218 keys, 2248937 bytes
+2026/05/04-15:43:19.294 ea0 Generated table #387@1: 15943 keys, 2186610 bytes
+2026/05/04-15:43:19.298 ea0 Generated table #388@1: 165 keys, 136477 bytes
+2026/05/04-15:43:19.298 ea0 Compacted 1@1 + 8@2 files => 17506872 bytes
+2026/05/04-15:43:19.299 ea0 compacted to: files[ 0 1 15 0 0 0 0 ]
+2026/05/04-15:43:19.299 ea0 Delete type=2 #364
+2026/05/04-15:43:19.299 ea0 Delete type=2 #365
+2026/05/04-15:43:19.299 ea0 Delete type=2 #366
+2026/05/04-15:43:19.299 ea0 Delete type=2 #367
+2026/05/04-15:43:19.299 ea0 Delete type=2 #368
+2026/05/04-15:43:19.299 ea0 Delete type=2 #369
+2026/05/04-15:43:19.299 ea0 Delete type=2 #370
+2026/05/04-15:43:19.299 ea0 Delete type=2 #371
+2026/05/04-15:43:19.299 ea0 Delete type=2 #378
